@@ -1,7 +1,7 @@
 {
   "name": "writing",
-  "version": "0.1.0",
-  "description": "Writing skills for prose people read: technical blog posts, technical primers, and rewriting copy so it sounds human instead of corporate.",
+  "version": "0.2.0",
+  "description": "Writing skills: technical blog posts, technical primers, conversational copy, a style for technical documents based on the writing rules of ASD-STE100, and tickets with Gherkin acceptance criteria.",
   "author": {
     "name": "Chris Heizmann"
   },
@@ -10,7 +10,9 @@
     "blog",
     "primer",
     "documentation",
-    "copywriting"
+    "copywriting",
+    "technical-writing",
+    "tickets"
   ],
   "homepage": "https://github.com/gelli/skills",
   "repository": "https://github.com/gelli/skills",
